@@ -1,50 +1,54 @@
 {
-  "base": "/site-demo/",
-  "home": "index",
-  "pages": [
+  "base" : "\/site-demo\/",
+  "home" : "index",
+  "pages" : [
     {
-      "slug": "index",
-      "title": "Welcome"
+      "slug" : "index",
+      "title" : "Welcome"
     },
     {
-      "children": [
+      "children" : [
         {
-          "slug": "publishing",
-          "title": "Publishing"
+          "slug" : "publishing",
+          "title" : "Publishing"
         }
       ],
-      "slug": "getting-started",
-      "title": "Getting started"
+      "slug" : "getting-started",
+      "title" : "Getting started"
     },
     {
-      "slug": "about",
-      "title": "About"
+      "slug" : "about",
+      "title" : "About"
     },
     {
-      "children": [
+      "children" : [
         {
-          "slug": "security-policy",
-          "title": "Security policy (24 pages, footnotes)"
+          "slug" : "security-policy",
+          "title" : "Security policy (24 pages, footnotes)"
         },
         {
-          "slug": "fips-140-3-security-policy-template-nist-81-headings",
-          "title": "FIPS 140-3 security policy template (NIST, 81 headings)"
+          "slug" : "fips-140-3-security-policy-template-nist-81-headings",
+          "title" : "FIPS 140-3 security policy template (NIST, 81 headings)"
         },
         {
-          "slug": "cmvp-revalidation-change-document-nist-tables",
-          "title": "CMVP revalidation change document (NIST, tables)"
+          "slug" : "cmvp-revalidation-change-document-nist-tables",
+          "title" : "CMVP revalidation change document (NIST, tables)"
+        },
+        {
+          "slug" : "starling-office-suite-33-pages-written-by-its-agent",
+          "title" : "Starling Office suite (33 pages, written by its agent)"
         }
       ],
-      "slug": "demos",
-      "title": "Published documents"
+      "slug" : "demos",
+      "title" : "Published documents"
     },
     {
-      "slug": "starling-desktop-manual",
-      "title": "Starling Desktop manual"
+      "slug" : "starling-desktop-manual",
+      "title" : "Starling Desktop manual"
     }
   ],
-  "repository": "https://github.com/starling-build/site-demo",
-  "template": "template/manual.docx",
-  "title": "Starling Site demo",
-  "url": "https://starling-build.github.io/site-demo"
+  "repository" : "https:\/\/github.com\/starling-build\/site-demo",
+  "template" : "template\/manual.docx",
+  "title" : "Starling Site demo",
+  "url" : "https:\/\/starling-build.github.io\/site-demo"
 }

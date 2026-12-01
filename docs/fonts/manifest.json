@@ -1,52 +1,61 @@
 [
   {
-    "url" : "fonts\/Selawik-Regular.ttf",
+    "brotli" : "fonts\/Selawik-Regular.ttf.br",
     "families" : [
       "Selawik"
-    ]
+    ],
+    "url" : "fonts\/Selawik-Regular.ttf"
   },
   {
-    "url" : "fonts\/Selawik-Semibold.ttf",
+    "brotli" : "fonts\/Selawik-Semibold.ttf.br",
     "families" : [
       "Selawik Semibold",
       "Selawik"
+    ],
+    "url" : "fonts\/Selawik-Semibold.ttf"
+  },
+  {
+    "url" : "fonts\/DejaVuSans.ttf",
+    "brotli" : "fonts\/DejaVuSans.ttf.br",
+    "fallback" : true,
+    "families" : [
+      "DejaVu Sans"
     ]
   },
   {
-    "families" : [
-      "DejaVu Sans"
-    ],
-    "fallback" : true,
-    "url" : "fonts\/DejaVuSans.ttf"
-  },
-  {
+    "brotli" : "fonts\/CupertinoIcons.ttf.br",
     "families" : [
       "CupertinoIcons"
     ],
     "url" : "fonts\/CupertinoIcons.ttf"
   },
   {
+    "brotli" : "fonts\/FluentSystemIcons-Regular.ttf.br",
     "families" : [
       "FluentSystemIcons"
     ],
     "url" : "fonts\/FluentSystemIcons-Regular.ttf"
   },
   {
+    "url" : "fonts\/ArchivoBlack-Regular.ttf",
+    "brotli" : "fonts\/ArchivoBlack-Regular.ttf.br",
+    "lazy" : true,
     "families" : [
-
-    ],
-    "url" : "fonts\/ArchivoBlack-Regular.ttf"
+      "Archivo Black"
+    ]
   },
   {
     "families" : [
       "Caladea"
     ],
-    "lazy" : true,
-    "url" : "fonts\/Caladea-Bold.ttf"
+    "brotli" : "fonts\/Caladea-BoldItalic.ttf.br",
+    "url" : "fonts\/Caladea-BoldItalic.ttf",
+    "lazy" : true
   },
   {
-    "url" : "fonts\/Caladea-BoldItalic.ttf",
     "lazy" : true,
+    "brotli" : "fonts\/Caladea-Bold.ttf.br",
+    "url" : "fonts\/Caladea-Bold.ttf",
     "families" : [
       "Caladea"
     ]
@@ -55,56 +64,65 @@
     "families" : [
       "Caladea"
     ],
+    "brotli" : "fonts\/Caladea-Italic.ttf.br",
     "url" : "fonts\/Caladea-Italic.ttf",
     "lazy" : true
   },
   {
+    "lazy" : true,
+    "brotli" : "fonts\/Caladea-Regular.ttf.br",
+    "url" : "fonts\/Caladea-Regular.ttf",
     "families" : [
       "Caladea"
+    ]
+  },
+  {
+    "brotli" : "fonts\/Carlito-BoldItalic.ttf.br",
+    "families" : [
+      "Carlito"
     ],
-    "url" : "fonts\/Caladea-Regular.ttf",
+    "url" : "fonts\/Carlito-BoldItalic.ttf"
+  },
+  {
+    "brotli" : "fonts\/Carlito-Bold.ttf.br",
+    "url" : "fonts\/Carlito-Bold.ttf",
+    "families" : [
+      "Carlito"
+    ]
+  },
+  {
+    "brotli" : "fonts\/Carlito-Italic.ttf.br",
+    "families" : [
+      "Carlito"
+    ],
+    "url" : "fonts\/Carlito-Italic.ttf"
+  },
+  {
+    "brotli" : "fonts\/Carlito-Regular.ttf.br",
+    "url" : "fonts\/Carlito-Regular.ttf",
+    "families" : [
+      "Carlito"
+    ]
+  },
+  {
+    "families" : [
+      "DejaVu Sans"
+    ],
+    "brotli" : "fonts\/DejaVuSans-BoldItalic.ttf.br",
+    "url" : "fonts\/DejaVuSans-BoldItalic.ttf",
     "lazy" : true
   },
   {
     "families" : [
-      "Carlito"
+      "DejaVu Sans"
     ],
-    "url" : "fonts\/Carlito-Bold.ttf"
-  },
-  {
-    "url" : "fonts\/Carlito-BoldItalic.ttf",
-    "families" : [
-      "Carlito"
-    ]
-  },
-  {
-    "url" : "fonts\/Carlito-Italic.ttf",
-    "families" : [
-      "Carlito"
-    ]
-  },
-  {
-    "families" : [
-      "Carlito"
-    ],
-    "url" : "fonts\/Carlito-Regular.ttf"
-  },
-  {
+    "brotli" : "fonts\/DejaVuSans-Bold.ttf.br",
     "url" : "fonts\/DejaVuSans-Bold.ttf",
-    "families" : [
-      "DejaVu Sans"
-    ],
     "lazy" : true
-  },
-  {
-    "families" : [
-      "DejaVu Sans"
-    ],
-    "lazy" : true,
-    "url" : "fonts\/DejaVuSans-BoldItalic.ttf"
   },
   {
     "url" : "fonts\/DejaVuSans-Italic.ttf",
+    "brotli" : "fonts\/DejaVuSans-Italic.ttf.br",
     "lazy" : true,
     "families" : [
       "DejaVu Sans"
@@ -112,404 +130,606 @@
   },
   {
     "lazy" : true,
+    "brotli" : "fonts\/DejaVuSans-Regular.ttf.br",
     "url" : "fonts\/DejaVuSans-Regular.ttf",
     "families" : [
       "DejaVu Sans"
     ]
   },
   {
+    "lazy" : true,
+    "brotli" : "fonts\/Lato-Black.ttf.br",
+    "url" : "fonts\/Lato-Black.ttf",
+    "families" : [
+      "Lato Black"
+    ]
+  },
+  {
+    "url" : "fonts\/Lato-BoldItalic.ttf",
+    "brotli" : "fonts\/Lato-BoldItalic.ttf.br",
+    "lazy" : true,
+    "families" : [
+      "Lato"
+    ]
+  },
+  {
+    "families" : [
+      "Lato"
+    ],
+    "brotli" : "fonts\/Lato-Bold.ttf.br",
+    "lazy" : true,
+    "url" : "fonts\/Lato-Bold.ttf"
+  },
+  {
+    "lazy" : true,
+    "brotli" : "fonts\/Lato-Italic.ttf.br",
+    "url" : "fonts\/Lato-Italic.ttf",
+    "families" : [
+      "Lato"
+    ]
+  },
+  {
+    "families" : [
+      "Lato Light"
+    ],
+    "brotli" : "fonts\/Lato-Light.ttf.br",
+    "lazy" : true,
+    "url" : "fonts\/Lato-Light.ttf"
+  },
+  {
+    "lazy" : true,
+    "brotli" : "fonts\/Lato-Regular.ttf.br",
+    "url" : "fonts\/Lato-Regular.ttf",
+    "families" : [
+      "Lato"
+    ]
+  },
+  {
+    "lazy" : true,
+    "brotli" : "fonts\/LiberationMono-BoldItalic.ttf.br",
+    "url" : "fonts\/LiberationMono-BoldItalic.ttf",
     "families" : [
       "Liberation Mono"
-    ],
-    "url" : "fonts\/LiberationMono-Bold.ttf",
-    "lazy" : true
+    ]
   },
   {
     "families" : [
       "Liberation Mono"
     ],
+    "brotli" : "fonts\/LiberationMono-Bold.ttf.br",
     "lazy" : true,
-    "url" : "fonts\/LiberationMono-BoldItalic.ttf"
+    "url" : "fonts\/LiberationMono-Bold.ttf"
   },
   {
     "lazy" : true,
+    "brotli" : "fonts\/LiberationMono-Italic.ttf.br",
     "url" : "fonts\/LiberationMono-Italic.ttf",
     "families" : [
       "Liberation Mono"
     ]
   },
   {
-    "url" : "fonts\/LiberationMono-Regular.ttf",
-    "lazy" : true,
     "families" : [
       "Liberation Mono"
-    ]
+    ],
+    "brotli" : "fonts\/LiberationMono-Regular.ttf.br",
+    "url" : "fonts\/LiberationMono-Regular.ttf",
+    "lazy" : true
+  },
+  {
+    "families" : [
+      "Liberation Sans"
+    ],
+    "brotli" : "fonts\/LiberationSans-BoldItalic.ttf.br",
+    "lazy" : true,
+    "url" : "fonts\/LiberationSans-BoldItalic.ttf"
+  },
+  {
+    "families" : [
+      "Liberation Sans Word"
+    ],
+    "brotli" : "fonts\/LiberationSansWord-BoldItalic.ttf.br",
+    "lazy" : true,
+    "url" : "fonts\/LiberationSansWord-BoldItalic.ttf"
   },
   {
     "lazy" : true,
+    "brotli" : "fonts\/LiberationSans-Bold.ttf.br",
     "url" : "fonts\/LiberationSans-Bold.ttf",
     "families" : [
       "Liberation Sans"
     ]
   },
   {
-    "lazy" : true,
     "families" : [
       "Liberation Sans Word"
     ],
-    "url" : "fonts\/LiberationSans-Bold.ttf"
-  },
-  {
+    "brotli" : "fonts\/LiberationSansWord-Bold.ttf.br",
     "lazy" : true,
-    "url" : "fonts\/LiberationSans-BoldItalic.ttf",
-    "families" : [
-      "Liberation Sans"
-    ]
-  },
-  {
-    "families" : [
-      "Liberation Sans Word"
-    ],
-    "url" : "fonts\/LiberationSans-BoldItalic.ttf",
-    "lazy" : true
+    "url" : "fonts\/LiberationSansWord-Bold.ttf"
   },
   {
     "url" : "fonts\/LiberationSans-Italic.ttf",
-    "families" : [
-      "Liberation Sans"
-    ],
-    "lazy" : true
-  },
-  {
+    "brotli" : "fonts\/LiberationSans-Italic.ttf.br",
     "lazy" : true,
     "families" : [
-      "Liberation Sans Word"
-    ],
-    "url" : "fonts\/LiberationSans-Italic.ttf"
-  },
-  {
-    "families" : [
       "Liberation Sans"
-    ],
-    "url" : "fonts\/LiberationSans-Regular.ttf",
-    "lazy" : true
+    ]
   },
   {
+    "url" : "fonts\/LiberationSansWord-Italic.ttf",
+    "brotli" : "fonts\/LiberationSansWord-Italic.ttf.br",
     "lazy" : true,
-    "url" : "fonts\/LiberationSans-Regular.ttf",
     "families" : [
       "Liberation Sans Word"
     ]
   },
   {
+    "url" : "fonts\/LiberationSans-Regular.ttf",
+    "brotli" : "fonts\/LiberationSans-Regular.ttf.br",
     "lazy" : true,
     "families" : [
-      "Liberation Serif"
-    ],
-    "url" : "fonts\/LiberationSerif-Bold.ttf"
-  },
-  {
-    "url" : "fonts\/LiberationSerif-Bold.ttf",
-    "lazy" : true,
-    "families" : [
-      "Liberation Serif Word"
+      "Liberation Sans"
     ]
   },
   {
+    "families" : [
+      "Liberation Sans Word"
+    ],
+    "brotli" : "fonts\/LiberationSansWord-Regular.ttf.br",
+    "url" : "fonts\/LiberationSansWord-Regular.ttf",
+    "lazy" : true
+  },
+  {
     "lazy" : true,
+    "brotli" : "fonts\/LiberationSerif-BoldItalic.ttf.br",
     "url" : "fonts\/LiberationSerif-BoldItalic.ttf",
     "families" : [
       "Liberation Serif"
     ]
   },
   {
+    "url" : "fonts\/LiberationSerifWord-BoldItalic.ttf",
+    "brotli" : "fonts\/LiberationSerifWord-BoldItalic.ttf.br",
     "lazy" : true,
     "families" : [
       "Liberation Serif Word"
-    ],
-    "url" : "fonts\/LiberationSerif-BoldItalic.ttf"
+    ]
+  },
+  {
+    "url" : "fonts\/LiberationSerif-Bold.ttf",
+    "brotli" : "fonts\/LiberationSerif-Bold.ttf.br",
+    "lazy" : true,
+    "families" : [
+      "Liberation Serif"
+    ]
+  },
+  {
+    "url" : "fonts\/LiberationSerifWord-Bold.ttf",
+    "brotli" : "fonts\/LiberationSerifWord-Bold.ttf.br",
+    "lazy" : true,
+    "families" : [
+      "Liberation Serif Word"
+    ]
+  },
+  {
+    "url" : "fonts\/LiberationSerif-Italic.ttf",
+    "brotli" : "fonts\/LiberationSerif-Italic.ttf.br",
+    "lazy" : true,
+    "families" : [
+      "Liberation Serif"
+    ]
+  },
+  {
+    "url" : "fonts\/LiberationSerifWord-Italic.ttf",
+    "brotli" : "fonts\/LiberationSerifWord-Italic.ttf.br",
+    "lazy" : true,
+    "families" : [
+      "Liberation Serif Word"
+    ]
   },
   {
     "families" : [
       "Liberation Serif"
     ],
-    "url" : "fonts\/LiberationSerif-Italic.ttf",
-    "lazy" : true
-  },
-  {
-    "url" : "fonts\/LiberationSerif-Italic.ttf",
-    "families" : [
-      "Liberation Serif Word"
-    ],
-    "lazy" : true
-  },
-  {
-    "url" : "fonts\/LiberationSerif-Regular.ttf",
-    "families" : [
-      "Liberation Serif"
-    ],
-    "lazy" : true
-  },
-  {
-    "families" : [
-      "Liberation Serif Word"
-    ],
+    "brotli" : "fonts\/LiberationSerif-Regular.ttf.br",
     "lazy" : true,
     "url" : "fonts\/LiberationSerif-Regular.ttf"
   },
   {
+    "lazy" : true,
+    "brotli" : "fonts\/LiberationSerifWord-Regular.ttf.br",
+    "url" : "fonts\/LiberationSerifWord-Regular.ttf",
+    "families" : [
+      "Liberation Serif Word"
+    ]
+  },
+  {
+    "url" : "fonts\/LibreFranklin-BoldItalic.ttf",
+    "brotli" : "fonts\/LibreFranklin-BoldItalic.ttf.br",
+    "lazy" : true,
     "families" : [
       "Libre Franklin"
-    ],
-    "lazy" : true,
-    "url" : "fonts\/LibreFranklin-Bold.ttf"
+    ]
   },
   {
     "families" : [
       "Libre Franklin"
     ],
-    "url" : "fonts\/LibreFranklin-BoldItalic.ttf",
+    "brotli" : "fonts\/LibreFranklin-Bold.ttf.br",
+    "url" : "fonts\/LibreFranklin-Bold.ttf",
     "lazy" : true
   },
   {
     "families" : [
       "Libre Franklin"
     ],
+    "brotli" : "fonts\/LibreFranklin-Italic.ttf.br",
     "lazy" : true,
     "url" : "fonts\/LibreFranklin-Italic.ttf"
   },
   {
-    "url" : "fonts\/LibreFranklin-Medium.ttf",
     "lazy" : true,
+    "brotli" : "fonts\/LibreFranklin-MediumItalic.ttf.br",
+    "url" : "fonts\/LibreFranklin-MediumItalic.ttf",
     "families" : [
       "Libre Franklin Medium"
     ]
   },
   {
-    "lazy" : true,
     "families" : [
       "Libre Franklin Medium"
     ],
-    "url" : "fonts\/LibreFranklin-MediumItalic.ttf"
+    "brotli" : "fonts\/LibreFranklin-Medium.ttf.br",
+    "lazy" : true,
+    "url" : "fonts\/LibreFranklin-Medium.ttf"
   },
   {
     "url" : "fonts\/LibreFranklin-Regular.ttf",
+    "brotli" : "fonts\/LibreFranklin-Regular.ttf.br",
     "lazy" : true,
     "families" : [
       "Libre Franklin"
     ]
   },
   {
+    "families" : [
+      "Noto Sans"
+    ],
+    "brotli" : "fonts\/NotoSans-BoldItalic.ttf.br",
+    "url" : "fonts\/NotoSans-BoldItalic.ttf",
+    "lazy" : true
+  },
+  {
+    "families" : [
+      "Noto Sans"
+    ],
+    "brotli" : "fonts\/NotoSans-Bold.ttf.br",
     "lazy" : true,
+    "url" : "fonts\/NotoSans-Bold.ttf"
+  },
+  {
+    "lazy" : true,
+    "brotli" : "fonts\/NotoSans-Italic.ttf.br",
+    "url" : "fonts\/NotoSans-Italic.ttf",
+    "families" : [
+      "Noto Sans"
+    ]
+  },
+  {
+    "lazy" : true,
+    "brotli" : "fonts\/NotoSans-Regular.ttf.br",
+    "url" : "fonts\/NotoSans-Regular.ttf",
+    "families" : [
+      "Noto Sans"
+    ]
+  },
+  {
+    "lazy" : true,
+    "brotli" : "fonts\/OpenSans-BoldItalic.ttf.br",
+    "url" : "fonts\/OpenSans-BoldItalic.ttf",
+    "families" : [
+      "Open Sans"
+    ]
+  },
+  {
+    "url" : "fonts\/OpenSans-Bold.ttf",
+    "brotli" : "fonts\/OpenSans-Bold.ttf.br",
+    "lazy" : true,
+    "families" : [
+      "Open Sans"
+    ]
+  },
+  {
+    "families" : [
+      "Open Sans"
+    ],
+    "brotli" : "fonts\/OpenSans-Italic.ttf.br",
+    "lazy" : true,
+    "url" : "fonts\/OpenSans-Italic.ttf"
+  },
+  {
+    "families" : [
+      "Open Sans"
+    ],
+    "brotli" : "fonts\/OpenSans-Regular.ttf.br",
+    "lazy" : true,
+    "url" : "fonts\/OpenSans-Regular.ttf"
+  },
+  {
+    "lazy" : true,
+    "brotli" : "fonts\/Poppins-BlackItalic.ttf.br",
+    "url" : "fonts\/Poppins-BlackItalic.ttf",
+    "families" : [
+      "Poppins Black"
+    ]
+  },
+  {
     "families" : [
       "Poppins Black"
     ],
+    "brotli" : "fonts\/Poppins-Black.ttf.br",
+    "lazy" : true,
     "url" : "fonts\/Poppins-Black.ttf"
   },
   {
     "lazy" : true,
+    "brotli" : "fonts\/Poppins-BoldItalic.ttf.br",
+    "url" : "fonts\/Poppins-BoldItalic.ttf",
     "families" : [
-      "Poppins Black"
-    ],
-    "url" : "fonts\/Poppins-BlackItalic.ttf"
+      "Poppins"
+    ]
   },
   {
     "families" : [
       "Poppins"
     ],
+    "brotli" : "fonts\/Poppins-Bold.ttf.br",
     "lazy" : true,
     "url" : "fonts\/Poppins-Bold.ttf"
   },
   {
-    "lazy" : true,
     "families" : [
       "Poppins"
     ],
-    "url" : "fonts\/Poppins-BoldItalic.ttf"
-  },
-  {
-    "url" : "fonts\/Poppins-Italic.ttf",
-    "families" : [
-      "Poppins"
-    ],
-    "lazy" : true
+    "brotli" : "fonts\/Poppins-Italic.ttf.br",
+    "lazy" : true,
+    "url" : "fonts\/Poppins-Italic.ttf"
   },
   {
     "lazy" : true,
+    "brotli" : "fonts\/Poppins-LightItalic.ttf.br",
+    "url" : "fonts\/Poppins-LightItalic.ttf",
+    "families" : [
+      "Poppins Light"
+    ]
+  },
+  {
     "families" : [
       "Poppins Light"
     ],
+    "brotli" : "fonts\/Poppins-Light.ttf.br",
+    "lazy" : true,
     "url" : "fonts\/Poppins-Light.ttf"
   },
   {
-    "families" : [
-      "Poppins Light"
-    ],
-    "url" : "fonts\/Poppins-LightItalic.ttf",
-    "lazy" : true
-  },
-  {
+    "url" : "fonts\/Poppins-MediumItalic.ttf",
+    "brotli" : "fonts\/Poppins-MediumItalic.ttf.br",
     "lazy" : true,
     "families" : [
       "Poppins Medium"
-    ],
-    "url" : "fonts\/Poppins-Medium.ttf"
+    ]
   },
   {
+    "url" : "fonts\/Poppins-Medium.ttf",
+    "brotli" : "fonts\/Poppins-Medium.ttf.br",
     "lazy" : true,
-    "url" : "fonts\/Poppins-MediumItalic.ttf",
     "families" : [
       "Poppins Medium"
     ]
   },
   {
     "lazy" : true,
+    "brotli" : "fonts\/Poppins-Regular.ttf.br",
+    "url" : "fonts\/Poppins-Regular.ttf",
     "families" : [
       "Poppins"
-    ],
-    "url" : "fonts\/Poppins-Regular.ttf"
-  },
-  {
-    "url" : "fonts\/Poppins-SemiBold.ttf",
-    "lazy" : true,
-    "families" : [
-      "Poppins SemiBold"
     ]
   },
   {
     "lazy" : true,
+    "brotli" : "fonts\/Poppins-SemiBoldItalic.ttf.br",
     "url" : "fonts\/Poppins-SemiBoldItalic.ttf",
     "families" : [
       "Poppins SemiBold"
     ]
   },
   {
-    "url" : "fonts\/SelawikDoc-Bold.ttf",
     "lazy" : true,
+    "brotli" : "fonts\/Poppins-SemiBold.ttf.br",
+    "url" : "fonts\/Poppins-SemiBold.ttf",
+    "families" : [
+      "Poppins SemiBold"
+    ]
+  },
+  {
+    "brotli" : "fonts\/RobotoSlab-ExtraBold.ttf.br",
+    "url" : "fonts\/RobotoSlab-ExtraBold.ttf",
+    "families" : [
+
+    ]
+  },
+  {
+    "lazy" : true,
+    "brotli" : "fonts\/SelawikDoc-Bold.ttf.br",
+    "url" : "fonts\/SelawikDoc-Bold.ttf",
     "families" : [
       "Selawik Doc"
     ]
   },
   {
     "lazy" : true,
+    "brotli" : "fonts\/SelawikDoc-Light.ttf.br",
     "url" : "fonts\/SelawikDoc-Light.ttf",
     "families" : [
       "Selawik Doc Light"
     ]
   },
   {
+    "url" : "fonts\/SelawikDoc-Regular.ttf",
+    "brotli" : "fonts\/SelawikDoc-Regular.ttf.br",
     "lazy" : true,
     "families" : [
       "Selawik Doc"
-    ],
-    "url" : "fonts\/SelawikDoc-Regular.ttf"
+    ]
   },
   {
+    "lazy" : true,
+    "brotli" : "fonts\/SelawikDoc-Semibold.ttf.br",
     "url" : "fonts\/SelawikDoc-Semibold.ttf",
     "families" : [
       "Selawik Doc Semibold"
-    ],
-    "lazy" : true
+    ]
   },
   {
     "families" : [
       "Selawik Doc Semilight"
     ],
-    "url" : "fonts\/SelawikDoc-Semilight.ttf",
-    "lazy" : true
+    "brotli" : "fonts\/SelawikDoc-Semilight.ttf.br",
+    "lazy" : true,
+    "url" : "fonts\/SelawikDoc-Semilight.ttf"
   },
   {
+    "url" : "fonts\/StarlingFangSong-Regular.ttf",
+    "brotli" : "fonts\/StarlingFangSong-Regular.ttf.br",
+    "lazy" : true,
     "families" : [
-
-    ],
-    "url" : "fonts\/StarlingFangSong-Regular.ttf"
-  },
-  {
-    "url" : "fonts\/WorkSans-Bold.ttf",
-    "families" : [
-      "Work Sans"
-    ],
-    "lazy" : true
+      "Starling FangSong"
+    ]
   },
   {
     "lazy" : true,
+    "brotli" : "fonts\/WorkSans-BoldItalic.ttf.br",
     "url" : "fonts\/WorkSans-BoldItalic.ttf",
     "families" : [
       "Work Sans"
     ]
   },
   {
+    "url" : "fonts\/WorkSans-Bold.ttf",
+    "brotli" : "fonts\/WorkSans-Bold.ttf.br",
+    "lazy" : true,
     "families" : [
       "Work Sans"
-    ],
-    "lazy" : true,
-    "url" : "fonts\/WorkSans-Italic.ttf"
+    ]
   },
   {
     "lazy" : true,
+    "brotli" : "fonts\/WorkSans-Italic.ttf.br",
+    "url" : "fonts\/WorkSans-Italic.ttf",
+    "families" : [
+      "Work Sans"
+    ]
+  },
+  {
+    "url" : "fonts\/WorkSans-LightItalic.ttf",
+    "brotli" : "fonts\/WorkSans-LightItalic.ttf.br",
+    "lazy" : true,
+    "families" : [
+      "Work Sans Light"
+    ]
+  },
+  {
+    "lazy" : true,
+    "brotli" : "fonts\/WorkSans-Light.ttf.br",
     "url" : "fonts\/WorkSans-Light.ttf",
     "families" : [
       "Work Sans Light"
     ]
   },
   {
+    "url" : "fonts\/WorkSans-MediumItalic.ttf",
+    "brotli" : "fonts\/WorkSans-MediumItalic.ttf.br",
     "lazy" : true,
-    "url" : "fonts\/WorkSans-LightItalic.ttf",
     "families" : [
-      "Work Sans Light"
+      "Work Sans Medium"
     ]
   },
   {
-    "url" : "fonts\/WorkSans-Medium.ttf",
     "families" : [
       "Work Sans Medium"
     ],
+    "brotli" : "fonts\/WorkSans-Medium.ttf.br",
+    "lazy" : true,
+    "url" : "fonts\/WorkSans-Medium.ttf"
+  },
+  {
+    "lazy" : true,
+    "brotli" : "fonts\/WorkSans-Regular.ttf.br",
+    "url" : "fonts\/WorkSans-Regular.ttf",
+    "families" : [
+      "Work Sans"
+    ]
+  },
+  {
+    "families" : [
+      "TeX Gyre Adventor"
+    ],
+    "brotli" : "fonts\/TeXGyreAdventor-BoldItalic.otf.br",
+    "url" : "fonts\/TeXGyreAdventor-BoldItalic.otf",
     "lazy" : true
   },
   {
     "families" : [
-      "Work Sans Medium"
+      "TeX Gyre Adventor"
     ],
-    "lazy" : true,
-    "url" : "fonts\/WorkSans-MediumItalic.ttf"
-  },
-  {
-    "families" : [
-      "Work Sans"
-    ],
-    "lazy" : true,
-    "url" : "fonts\/WorkSans-Regular.ttf"
-  },
-  {
-    "lazy" : true,
+    "brotli" : "fonts\/TeXGyreAdventor-Bold.otf.br",
     "url" : "fonts\/TeXGyreAdventor-Bold.otf",
+    "lazy" : true
+  },
+  {
+    "lazy" : true,
+    "brotli" : "fonts\/TeXGyreAdventor-Italic.otf.br",
+    "url" : "fonts\/TeXGyreAdventor-Italic.otf",
     "families" : [
       "TeX Gyre Adventor"
     ]
   },
   {
-    "url" : "fonts\/TeXGyreAdventor-BoldItalic.otf",
+    "url" : "fonts\/TeXGyreAdventor-Regular.otf",
+    "brotli" : "fonts\/TeXGyreAdventor-Regular.otf.br",
     "lazy" : true,
     "families" : [
       "TeX Gyre Adventor"
     ]
   },
   {
-    "families" : [
-      "TeX Gyre Adventor"
-    ],
+    "url" : "fonts\/TeXGyreCursor-BoldItalic.otf",
+    "brotli" : "fonts\/TeXGyreCursor-BoldItalic.otf.br",
     "lazy" : true,
-    "url" : "fonts\/TeXGyreAdventor-Italic.otf"
-  },
-  {
     "families" : [
-      "TeX Gyre Adventor"
-    ],
-    "lazy" : true,
-    "url" : "fonts\/TeXGyreAdventor-Regular.otf"
+      "TeX Gyre Cursor"
+    ]
   },
   {
     "url" : "fonts\/TeXGyreCursor-Bold.otf",
+    "brotli" : "fonts\/TeXGyreCursor-Bold.otf.br",
+    "lazy" : true,
+    "families" : [
+      "TeX Gyre Cursor"
+    ]
+  },
+  {
+    "lazy" : true,
+    "brotli" : "fonts\/TeXGyreCursor-Italic.otf.br",
+    "url" : "fonts\/TeXGyreCursor-Italic.otf",
+    "families" : [
+      "TeX Gyre Cursor"
+    ]
+  },
+  {
+    "url" : "fonts\/TeXGyreCursor-Regular.otf",
+    "brotli" : "fonts\/TeXGyreCursor-Regular.otf.br",
     "lazy" : true,
     "families" : [
       "TeX Gyre Cursor"
@@ -517,41 +737,23 @@
   },
   {
     "families" : [
-      "TeX Gyre Cursor"
-    ],
-    "url" : "fonts\/TeXGyreCursor-BoldItalic.otf",
-    "lazy" : true
-  },
-  {
-    "families" : [
-      "TeX Gyre Cursor"
-    ],
-    "url" : "fonts\/TeXGyreCursor-Italic.otf",
-    "lazy" : true
-  },
-  {
-    "families" : [
-      "TeX Gyre Cursor"
-    ],
-    "lazy" : true,
-    "url" : "fonts\/TeXGyreCursor-Regular.otf"
-  },
-  {
-    "families" : [
       "TeX Gyre Pagella"
     ],
+    "brotli" : "fonts\/TeXGyrePagella-BoldItalic.otf.br",
+    "url" : "fonts\/TeXGyrePagella-BoldItalic.otf",
+    "lazy" : true
+  },
+  {
+    "lazy" : true,
+    "brotli" : "fonts\/TeXGyrePagella-Bold.otf.br",
     "url" : "fonts\/TeXGyrePagella-Bold.otf",
-    "lazy" : true
-  },
-  {
-    "lazy" : true,
     "families" : [
       "TeX Gyre Pagella"
-    ],
-    "url" : "fonts\/TeXGyrePagella-BoldItalic.otf"
+    ]
   },
   {
     "lazy" : true,
+    "brotli" : "fonts\/TeXGyrePagella-Italic.otf.br",
     "url" : "fonts\/TeXGyrePagella-Italic.otf",
     "families" : [
       "TeX Gyre Pagella"
@@ -559,9 +761,668 @@
   },
   {
     "url" : "fonts\/TeXGyrePagella-Regular.otf",
+    "brotli" : "fonts\/TeXGyrePagella-Regular.otf.br",
     "lazy" : true,
     "families" : [
       "TeX Gyre Pagella"
     ]
+  },
+  {
+    "weight" : 400,
+    "brotli" : "fonts\/NotoSansCJK-Regular.ttc.br",
+    "fallback" : true,
+    "url" : "fonts\/NotoSansCJK-Regular.ttc",
+    "order" : 1,
+    "scripts" : [
+      "cjk-sc",
+      "cjk-tc",
+      "cjk-jp",
+      "cjk-kr",
+      "cjk-hk"
+    ],
+    "faces" : [
+      {
+        "family" : "Noto Sans CJK SC",
+        "index" : 2
+      },
+      {
+        "index" : 3,
+        "family" : "Noto Sans CJK TC"
+      },
+      {
+        "index" : 0,
+        "family" : "Noto Sans CJK JP"
+      },
+      {
+        "index" : 1,
+        "family" : "Noto Sans CJK KR"
+      },
+      {
+        "family" : "Noto Sans CJK HK",
+        "index" : 4
+      }
+    ],
+    "sha256" : "b76b0433203017ca80401b2ee0dd69350349871c4b19d504c34dbdd80541690a",
+    "lazy" : true,
+    "bytes" : 19484784
+  },
+  {
+    "weight" : 700,
+    "url" : "fonts\/NotoSansCJK-Bold.ttc",
+    "order" : 1,
+    "brotli" : "fonts\/NotoSansCJK-Bold.ttc.br",
+    "scripts" : [
+      "cjk-sc",
+      "cjk-tc",
+      "cjk-jp",
+      "cjk-kr",
+      "cjk-hk"
+    ],
+    "fallback" : true,
+    "faces" : [
+      {
+        "family" : "Noto Sans CJK SC",
+        "index" : 2
+      },
+      {
+        "family" : "Noto Sans CJK TC",
+        "index" : 3
+      },
+      {
+        "index" : 0,
+        "family" : "Noto Sans CJK JP"
+      },
+      {
+        "index" : 1,
+        "family" : "Noto Sans CJK KR"
+      },
+      {
+        "family" : "Noto Sans CJK HK",
+        "index" : 4
+      }
+    ],
+    "sha256" : "faa5f3656a78b2e2d450d27fe8382c778bc2b6bb5ea29c986664a6a435056ceb",
+    "lazy" : true,
+    "bytes" : 20050760
+  },
+  {
+    "weight" : 400,
+    "brotli" : "fonts\/NotoSerifCJK-Regular.ttc.br",
+    "url" : "fonts\/NotoSerifCJK-Regular.ttc",
+    "fallback" : false,
+    "scripts" : [
+      "cjk-sc",
+      "cjk-tc",
+      "cjk-jp",
+      "cjk-kr",
+      "cjk-hk"
+    ],
+    "order" : 0,
+    "faces" : [
+      {
+        "index" : 2,
+        "family" : "Noto Serif CJK SC"
+      },
+      {
+        "index" : 3,
+        "family" : "Noto Serif CJK TC"
+      },
+      {
+        "family" : "Noto Serif CJK JP",
+        "index" : 0
+      },
+      {
+        "index" : 1,
+        "family" : "Noto Serif CJK KR"
+      },
+      {
+        "family" : "Noto Serif CJK HK",
+        "index" : 4
+      },
+      {
+        "family" : "Ink+0.07 Noto Serif CJK TC",
+        "index" : 3
+      }
+    ],
+    "sha256" : "5d9c31a059600193c9d7968a998bde886ccdc77e934006ad243b41794c496a7d",
+    "lazy" : true,
+    "bytes" : 26411360
+  },
+  {
+    "weight" : 700,
+    "url" : "fonts\/NotoSerifCJK-Bold.ttc",
+    "fallback" : false,
+    "brotli" : "fonts\/NotoSerifCJK-Bold.ttc.br",
+    "order" : 0,
+    "scripts" : [
+      "cjk-sc",
+      "cjk-tc",
+      "cjk-jp",
+      "cjk-kr",
+      "cjk-hk"
+    ],
+    "faces" : [
+      {
+        "index" : 2,
+        "family" : "Noto Serif CJK SC"
+      },
+      {
+        "family" : "Noto Serif CJK TC",
+        "index" : 3
+      },
+      {
+        "family" : "Noto Serif CJK JP",
+        "index" : 0
+      },
+      {
+        "family" : "Noto Serif CJK KR",
+        "index" : 1
+      },
+      {
+        "family" : "Noto Serif CJK HK",
+        "index" : 4
+      },
+      {
+        "index" : 3,
+        "family" : "Ink+0.07 Noto Serif CJK TC"
+      }
+    ],
+    "sha256" : "1505ee3b9c0890fae6302ee0e9c6fd74d690f4a55a6ace1d9944f3f6352d622d",
+    "lazy" : true,
+    "bytes" : 27397052
+  },
+  {
+    "weight" : 400,
+    "url" : "fonts\/NotoSansArabic-Regular.ttf",
+    "fallback" : true,
+    "order" : 2,
+    "scripts" : [
+      "arabic"
+    ],
+    "brotli" : "fonts\/NotoSansArabic-Regular.ttf.br",
+    "faces" : [
+      {
+        "index" : -1,
+        "family" : "Noto Sans Arabic"
+      }
+    ],
+    "sha256" : "504d7407d86875acf7d04dfaa0fd7524d0b8797723bc4aa18022f29db25b0b6e",
+    "lazy" : true,
+    "bytes" : 244072
+  },
+  {
+    "weight" : 700,
+    "url" : "fonts\/NotoSansArabic-Bold.ttf",
+    "fallback" : true,
+    "brotli" : "fonts\/NotoSansArabic-Bold.ttf.br",
+    "scripts" : [
+      "arabic"
+    ],
+    "order" : 2,
+    "faces" : [
+      {
+        "index" : -1,
+        "family" : "Noto Sans Arabic"
+      }
+    ],
+    "sha256" : "ded6fc7359ca36d15d7aab9ef0c066e21ce48b26a069994d6602fa2cb9a1b952",
+    "lazy" : true,
+    "bytes" : 252940
+  },
+  {
+    "weight" : 400,
+    "brotli" : "fonts\/NotoNaskhArabic-Regular.ttf.br",
+    "fallback" : true,
+    "order" : 3,
+    "scripts" : [
+      "arabic"
+    ],
+    "url" : "fonts\/NotoNaskhArabic-Regular.ttf",
+    "faces" : [
+      {
+        "family" : "Noto Naskh Arabic",
+        "index" : -1
+      }
+    ],
+    "sha256" : "8c67eaa2f0086872628fc3f7f760386f83c8be5c5e9a1ba3a38891237b2ac7cb",
+    "lazy" : true,
+    "bytes" : 175792
+  },
+  {
+    "weight" : 700,
+    "url" : "fonts\/NotoNaskhArabic-Bold.ttf",
+    "fallback" : true,
+    "order" : 3,
+    "scripts" : [
+      "arabic"
+    ],
+    "brotli" : "fonts\/NotoNaskhArabic-Bold.ttf.br",
+    "faces" : [
+      {
+        "family" : "Noto Naskh Arabic",
+        "index" : -1
+      }
+    ],
+    "sha256" : "b5cbcb561b4b540ff11d7b6934577dbbbbb9e1d152d47f6f31f19176d58ff39c",
+    "lazy" : true,
+    "bytes" : 181192
+  },
+  {
+    "weight" : 400,
+    "url" : "fonts\/NotoSansHebrew-Regular.ttf",
+    "brotli" : "fonts\/NotoSansHebrew-Regular.ttf.br",
+    "fallback" : true,
+    "scripts" : [
+      "hebrew"
+    ],
+    "order" : 4,
+    "faces" : [
+      {
+        "index" : -1,
+        "family" : "Noto Sans Hebrew"
+      }
+    ],
+    "sha256" : "436900d5ad77d33e4234247f3076eaecd25b92b9bea0519514f684140e3566a7",
+    "lazy" : true,
+    "bytes" : 26892
+  },
+  {
+    "weight" : 700,
+    "url" : "fonts\/NotoSansHebrew-Bold.ttf",
+    "order" : 4,
+    "brotli" : "fonts\/NotoSansHebrew-Bold.ttf.br",
+    "scripts" : [
+      "hebrew"
+    ],
+    "fallback" : true,
+    "faces" : [
+      {
+        "index" : -1,
+        "family" : "Noto Sans Hebrew"
+      }
+    ],
+    "sha256" : "d3b01343f71e8a93fffb84c345a1aecbaf4694b98d0eaace916cb9eac9e6dcd3",
+    "lazy" : true,
+    "bytes" : 27156
+  },
+  {
+    "weight" : 400,
+    "brotli" : "fonts\/NotoSerifHebrew-Regular.ttf.br",
+    "order" : 5,
+    "fallback" : true,
+    "scripts" : [
+      "hebrew"
+    ],
+    "url" : "fonts\/NotoSerifHebrew-Regular.ttf",
+    "faces" : [
+      {
+        "index" : -1,
+        "family" : "Noto Serif Hebrew"
+      }
+    ],
+    "sha256" : "789b7e7e3ff4d95a5e105872a385db12c50c08b60ad5b773d25a3bec86621abf",
+    "lazy" : true,
+    "bytes" : 31172
+  },
+  {
+    "weight" : 700,
+    "brotli" : "fonts\/NotoSerifHebrew-Bold.ttf.br",
+    "fallback" : true,
+    "url" : "fonts\/NotoSerifHebrew-Bold.ttf",
+    "order" : 5,
+    "scripts" : [
+      "hebrew"
+    ],
+    "faces" : [
+      {
+        "index" : -1,
+        "family" : "Noto Serif Hebrew"
+      }
+    ],
+    "sha256" : "95150a28d438cba6c79393ef18ad06f39a8b53a7d457e61d8c9d585176ef36da",
+    "lazy" : true,
+    "bytes" : 31888
+  },
+  {
+    "weight" : 400,
+    "url" : "fonts\/NotoSansThai-Regular.ttf",
+    "brotli" : "fonts\/NotoSansThai-Regular.ttf.br",
+    "order" : 9,
+    "scripts" : [
+      "thai"
+    ],
+    "fallback" : true,
+    "faces" : [
+      {
+        "family" : "Noto Sans Thai",
+        "index" : -1
+      }
+    ],
+    "sha256" : "dfbd5ed0f1e68c3cbc51aa08f646d1ab0e68e7c4ceab70a69e465225ff701f93",
+    "lazy" : true,
+    "bytes" : 37744
+  },
+  {
+    "weight" : 700,
+    "brotli" : "fonts\/NotoSansThai-Bold.ttf.br",
+    "fallback" : true,
+    "order" : 9,
+    "scripts" : [
+      "thai"
+    ],
+    "url" : "fonts\/NotoSansThai-Bold.ttf",
+    "faces" : [
+      {
+        "index" : -1,
+        "family" : "Noto Sans Thai"
+      }
+    ],
+    "sha256" : "97bbc8ea98328325285f2f552228c7aac1db39d8f38f0096a61ba7df1f1f780e",
+    "lazy" : true,
+    "bytes" : 37788
+  },
+  {
+    "weight" : 400,
+    "brotli" : "fonts\/NotoSansBengali-Regular.ttf.br",
+    "fallback" : true,
+    "url" : "fonts\/NotoSansBengali-Regular.ttf",
+    "scripts" : [
+      "bengali"
+    ],
+    "order" : 6,
+    "faces" : [
+      {
+        "family" : "Noto Sans Bengali",
+        "index" : -1
+      }
+    ],
+    "sha256" : "9bb35b3547829ecc42041b6017e87fd4c5f1da1edcd00f59171777050f346018",
+    "lazy" : true,
+    "bytes" : 201964
+  },
+  {
+    "weight" : 700,
+    "brotli" : "fonts\/NotoSansBengali-Bold.ttf.br",
+    "order" : 6,
+    "fallback" : true,
+    "url" : "fonts\/NotoSansBengali-Bold.ttf",
+    "scripts" : [
+      "bengali"
+    ],
+    "faces" : [
+      {
+        "index" : -1,
+        "family" : "Noto Sans Bengali"
+      }
+    ],
+    "sha256" : "22c9ff99baca4d31c531ce450a1369beed889467e1ad964f4b8a6f810aa46955",
+    "lazy" : true,
+    "bytes" : 210996
+  },
+  {
+    "weight" : 400,
+    "brotli" : "fonts\/NotoSansDevanagari-Regular.ttf.br",
+    "order" : 7,
+    "fallback" : true,
+    "scripts" : [
+      "devanagari"
+    ],
+    "url" : "fonts\/NotoSansDevanagari-Regular.ttf",
+    "faces" : [
+      {
+        "index" : -1,
+        "family" : "Noto Sans Devanagari"
+      }
+    ],
+    "sha256" : "79a470365ccb210fa3c7d8d8ff2e005ef9d983cfd067f735a0caf7e15070ca9f",
+    "lazy" : true,
+    "bytes" : 229336
+  },
+  {
+    "weight" : 700,
+    "brotli" : "fonts\/NotoSansDevanagari-Bold.ttf.br",
+    "order" : 7,
+    "url" : "fonts\/NotoSansDevanagari-Bold.ttf",
+    "scripts" : [
+      "devanagari"
+    ],
+    "fallback" : true,
+    "faces" : [
+      {
+        "family" : "Noto Sans Devanagari",
+        "index" : -1
+      }
+    ],
+    "sha256" : "77ad688cfe1dc55185bf4edb4db3c614202c65dd23a1463ad0e23fc52bcc9a5c",
+    "lazy" : true,
+    "bytes" : 237660
+  },
+  {
+    "weight" : 400,
+    "url" : "fonts\/NotoColorEmoji-Pictographs.ttf",
+    "brotli" : "fonts\/NotoColorEmoji-Pictographs.ttf.br",
+    "order" : 8,
+    "scripts" : [
+      "emoji"
+    ],
+    "fallback" : true,
+    "faces" : [
+      {
+        "index" : -1,
+        "family" : "Noto Color Emoji Pictographs"
+      }
+    ],
+    "sha256" : "2babe375f708225a6cfc6fe870bba15cdfbadc260d4bb96040413310608b64a2",
+    "lazy" : true,
+    "bytes" : 6871860
+  },
+  {
+    "weight" : 400,
+    "brotli" : "fonts\/DejaVuMathTeXGyre.ttf.br",
+    "fallback" : true,
+    "url" : "fonts\/DejaVuMathTeXGyre.ttf",
+    "scripts" : [
+      "math"
+    ],
+    "order" : 9,
+    "faces" : [
+      {
+        "family" : "DejaVu Math TeX Gyre",
+        "index" : -1
+      }
+    ],
+    "sha256" : "f98d7f2ad03cdceffb8bcee71eed84055d15b0098b4b1f5a22653ba5931d3da5",
+    "lazy" : true,
+    "bytes" : 577192
+  },
+  {
+    "weight" : 400,
+    "url" : "fonts\/NotoColorEmoji-Variation.ttf",
+    "fallback" : false,
+    "order" : 0,
+    "scripts" : [
+      "emoji"
+    ],
+    "brotli" : "fonts\/NotoColorEmoji-Variation.ttf.br",
+    "faces" : [
+      {
+        "index" : -1,
+        "family" : "Noto Color Emoji Variation"
+      }
+    ],
+    "sha256" : "8ccdc7cca6515eaa4e9e15573a95dc28d508088a6bba05ca30bbdcea07fb2d5f",
+    "lazy" : true,
+    "bytes" : 373624
+  },
+  {
+    "weight" : 400,
+    "brotli" : "fonts\/NotoSansTelugu-Regular.ttf.br",
+    "order" : 10,
+    "url" : "fonts\/NotoSansTelugu-Regular.ttf",
+    "scripts" : [
+      "telugu"
+    ],
+    "fallback" : true,
+    "faces" : [
+      {
+        "index" : -1,
+        "family" : "Noto Sans Telugu"
+      }
+    ],
+    "sha256" : "cb3165071121b1e80c55a041d0c1f79b3bbc68e4b0eab37b0d881958dfc3ed7a",
+    "lazy" : true,
+    "bytes" : 194732
+  },
+  {
+    "weight" : 700,
+    "url" : "fonts\/NotoSansTelugu-Bold.ttf",
+    "fallback" : true,
+    "order" : 10,
+    "brotli" : "fonts\/NotoSansTelugu-Bold.ttf.br",
+    "scripts" : [
+      "telugu"
+    ],
+    "faces" : [
+      {
+        "family" : "Noto Sans Telugu",
+        "index" : -1
+      }
+    ],
+    "sha256" : "34e3a81c02ea8474f00b1046cbb183461648fd253a56475140d6b025db828b5b",
+    "lazy" : true,
+    "bytes" : 202444
+  },
+  {
+    "weight" : 400,
+    "url" : "fonts\/NotoSansGurmukhi-Regular.ttf",
+    "fallback" : true,
+    "brotli" : "fonts\/NotoSansGurmukhi-Regular.ttf.br",
+    "scripts" : [
+      "gurmukhi"
+    ],
+    "order" : 11,
+    "faces" : [
+      {
+        "index" : -1,
+        "family" : "Noto Sans Gurmukhi"
+      }
+    ],
+    "sha256" : "1db960ff6f506a98f5b3ece78f54618388c6187e7edf8ceee5ab63389c0db3ab",
+    "lazy" : true,
+    "bytes" : 52852
+  },
+  {
+    "weight" : 700,
+    "url" : "fonts\/NotoSansGurmukhi-Bold.ttf",
+    "fallback" : true,
+    "order" : 11,
+    "scripts" : [
+      "gurmukhi"
+    ],
+    "brotli" : "fonts\/NotoSansGurmukhi-Bold.ttf.br",
+    "faces" : [
+      {
+        "index" : -1,
+        "family" : "Noto Sans Gurmukhi"
+      }
+    ],
+    "sha256" : "ded9c1f56a7ed0b835cfef5dd642f26cfc0f41a16fbc08008d376ddcc91d606e",
+    "lazy" : true,
+    "bytes" : 52856
+  },
+  {
+    "weight" : 400,
+    "url" : "fonts\/NotoSansGujarati-Regular.ttf",
+    "fallback" : true,
+    "brotli" : "fonts\/NotoSansGujarati-Regular.ttf.br",
+    "scripts" : [
+      "gujarati"
+    ],
+    "order" : 12,
+    "faces" : [
+      {
+        "index" : -1,
+        "family" : "Noto Sans Gujarati"
+      }
+    ],
+    "sha256" : "4468a3a24516831874fb4a867b760a22257944584e478d32a97e3c4d4bfc6400",
+    "lazy" : true,
+    "bytes" : 205124
+  },
+  {
+    "weight" : 700,
+    "brotli" : "fonts\/NotoSansGujarati-Bold.ttf.br",
+    "order" : 12,
+    "url" : "fonts\/NotoSansGujarati-Bold.ttf",
+    "scripts" : [
+      "gujarati"
+    ],
+    "fallback" : true,
+    "faces" : [
+      {
+        "index" : -1,
+        "family" : "Noto Sans Gujarati"
+      }
+    ],
+    "sha256" : "db2b642c28b021da8cb0f3463bf41376549c850aa718ca863ec3ff5d5df0f2f7",
+    "lazy" : true,
+    "bytes" : 202944
+  },
+  {
+    "weight" : 400,
+    "brotli" : "fonts\/LXGWWenKaiTC-Regular.ttf.br",
+    "url" : "fonts\/LXGWWenKaiTC-Regular.ttf",
+    "order" : 0,
+    "scripts" : [
+      "cjk-tc"
+    ],
+    "fallback" : false,
+    "faces" : [
+      {
+        "index" : -1,
+        "family" : "LXGW WenKai TC"
+      }
+    ],
+    "sha256" : "e20675341ca998e33d603e3e26d85748d07ce335e619a14a0e5d89f24b4483d5",
+    "lazy" : true,
+    "bytes" : 4757660
+  },
+  {
+    "weight" : 400,
+    "url" : "fonts\/STIXTwoMath-Regular.otf",
+    "fallback" : false,
+    "order" : 0,
+    "scripts" : [
+      "math"
+    ],
+    "brotli" : "fonts\/STIXTwoMath-Regular.otf.br",
+    "faces" : [
+      {
+        "index" : -1,
+        "family" : "STIX Two Math"
+      }
+    ],
+    "sha256" : "f2076b9f1676438439dd41e23676f5ab99056e83d6b8f8c27841591ef2ccfa72",
+    "lazy" : true,
+    "bytes" : 838652
+  },
+  {
+    "weight" : 400,
+    "brotli" : "fonts\/NotoSansMongolian-Regular.ttf.br",
+    "url" : "fonts\/NotoSansMongolian-Regular.ttf",
+    "order" : 13,
+    "scripts" : [
+      "mongolian"
+    ],
+    "fallback" : true,
+    "faces" : [
+      {
+        "family" : "Noto Sans Mongolian",
+        "index" : -1
+      }
+    ],
+    "sha256" : "2986e50b7c66b7cbc42a0d82cc8143697a25ef56e134fe19adfd685c5f4ea57f",
+    "lazy" : true,
+    "bytes" : 342708
   }
 ]
