@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""serve.py [port] — www/ at http://127.0.0.1:port/blog/, gzipped as GitHub Pages sends it."""
+"""serve.py [port] — docs/ at http://127.0.0.1:port/blog/, gzipped as GitHub Pages sends it."""
 import gzip
 import http.server
 import os
 import sys
 
-WWW = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "www")
+WWW = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "docs")
 
 
 class Handler(http.server.SimpleHTTPRequestHandler):

@@ -17,7 +17,7 @@ No web app, no wasm, and no JavaScript needed to read.
        ---
 
 2. Put its pictures and diagrams in `posts/<slug>/`.
-3. Run `python3 build.py`, then commit the post and `www/`.
+3. Run `python3 build.py`, then commit the post and `docs/`.
 
 Markdown extras:
 
@@ -32,7 +32,7 @@ Markdown extras:
 - `site.json` the blog's name, address and tagline
 - `static/` the style sheet, fonts (Libre Franklin, OFL) and favicon
 - `posts/` the sources
-- `www/` the built site, which is what gets served
+- `docs/` the built site, which is what gets served
 - `tests/` and `tools/`
 
 ## Check
@@ -48,6 +48,5 @@ Screenshots and timing on a throttled phone (Node 22 and Chromium; set
 
 ## Publishing
 
-GitHub Pages' "deploy from a branch" serves only the repository root or
-`/docs`, so serving `www/` needs a GitHub Actions workflow (upload `www/` as
-the Pages artifact). There is none yet.
+GitHub Pages serves `docs/` on `main` (Settings → Pages: deploy from a branch,
+`main`, `/docs`). Build, commit `docs/` with the post, and push `main`.

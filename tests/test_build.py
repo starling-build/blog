@@ -1,7 +1,7 @@
 """python3 -m unittest discover -s tests
 
 Unit tests of the generator, then checks on the real posts: nothing of a .md is lost, the HTML is well formed,
-every internal link and anchor lands, and www/ is what build.py makes today."""
+every internal link and anchor lands, and docs/ is what build.py makes today."""
 import filecmp
 import html.parser
 import os
@@ -136,7 +136,7 @@ class Site(unittest.TestCase):
         for name, text in files.items():
             with open(os.path.join(root, name), "w", encoding="utf-8") as f:
                 f.write(text)
-        cls.out = os.path.join(root, "www")
+        cls.out = os.path.join(root, "docs")
         build.build(cls.out, root)
 
     @classmethod
@@ -177,12 +177,12 @@ class Site(unittest.TestCase):
 
 
 class Published(unittest.TestCase):
-    """The real posts and the checked-in www/."""
+    """The real posts and the checked-in docs/."""
 
     @classmethod
     def setUpClass(cls):
         cls.tmp = tempfile.TemporaryDirectory()
-        cls.out = os.path.join(cls.tmp.name, "www")
+        cls.out = os.path.join(cls.tmp.name, "docs")
         cls.posts = build.build(cls.out)
 
     @classmethod
@@ -259,14 +259,14 @@ class Published(unittest.TestCase):
             self.assertEqual(re.findall(r'(?:src="|url\("?)(?:https?:)?//[^"]+', text), [], path)
             self.assertEqual(re.findall(r'<script[^>]+src=|rel="stylesheet"', text), [], path)
 
-    def test_www_is_current(self):
+    def test_docs_is_current(self):
         def compare(d):
             self.assertEqual(d.left_only + d.right_only, [], f"run python3 build.py: {d.left}")
             _, differ, errors = filecmp.cmpfiles(d.left, d.right, d.common_files, shallow=False)
             self.assertEqual(differ + errors, [], f"run python3 build.py: {d.left}")
             for sub in d.subdirs.values():
                 compare(sub)
-        compare(filecmp.dircmp(os.path.join(ROOT, "www"), self.out, ignore=[]))
+        compare(filecmp.dircmp(os.path.join(ROOT, "docs"), self.out, ignore=[]))
 
 
 if __name__ == "__main__":

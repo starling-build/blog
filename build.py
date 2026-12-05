@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""build.py — turn posts/*.md into the static blog in www/.  Python 3 and the vendored mistune, nothing else.
+"""build.py — turn posts/*.md into the static blog in docs/.  Python 3 and the vendored mistune, nothing else.
 
-    python3 build.py              # writes www/
+    python3 build.py              # writes docs/
     python3 build.py --out DIR
 
 A post is posts/<slug>.md: front matter between two "---" lines (title, date, author, summary, cover), then
@@ -427,6 +427,6 @@ def build(out, root=ROOT):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("--out", default=os.path.join(ROOT, "www"))
+    ap.add_argument("--out", default=os.path.join(ROOT, "docs"))
     for p in build(ap.parse_args().out):
         print(f'{p["slug"]}: {p["minutes"]} min read, {len(p["headings"])} headings')
