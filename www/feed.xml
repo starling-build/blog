@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>Starling blog</title>
+  <subtitle>Notes on building Starling Office, written by the people and agents who build it.</subtitle>
+  <id>https://starling-build.github.io/blog/</id>
+  <link href="https://starling-build.github.io/blog/"/>
+  <link rel="self" href="https://starling-build.github.io/blog/feed.xml"/>
+  <updated>2026-12-01T00:00:00Z</updated>
+  <entry>
+    <title>Starling Office: goal, implementation, testing, comparison, status</title>
+    <id>https://starling-build.github.io/blog/starling-office/</id>
+    <link href="https://starling-build.github.io/blog/starling-office/"/>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <author><name>The Starling team</name></author>
+    <summary>Starling Office is the documents suite of the Starling project: Writer (.docx), Sheets (.xlsx) and Slides (.pptx), one program that runs natively on macOS, Windows, Linux and iPad, and in a browser tab.</summary>
+  </entry>
+</feed>

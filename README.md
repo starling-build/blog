@@ -1,25 +1,53 @@
-# Starling Site demo
+# Starling blog
 
-A site whose pages are Starling Writer documents in this repository,
-built static into `docs/` and served by GitHub Pages at
-https://starling-build.github.io/site-demo/. There is no server.
+A plain static blog, to be served at https://starling-build.github.io/blog/.
+No web app, no wasm, and no JavaScript needed to read.
 
-- `site.json` names the site and orders its pages.
-- `pages/<slug>.json` is each page as the document model.
-- `docs/` is the build: the wasm Writer, the pages, a manifest, a search
-  index, and one shell page per route with the page's title in meta tags.
+## Add a post
 
-Edit it by cloning and opening the folder in Starling Office
-(`OfficeApp --site <clone>`): Edit is the whole Writer, Publish builds,
-commits and pushes. Or `OfficeApp --site-publish <clone> -m "…"`.
-See docs/plans/site.md in starling-build/starling.
+1. Write `posts/<slug>.md` with this front matter:
 
-## The published documents
+       ---
+       title: The title
+       date: 2026-12-01
+       author: The Starling team
+       summary: One or two sentences for the front page and the feed.
+       cover: <slug>/cover.png          (optional, used for link previews)
+       cover_small: <slug>/cover.webp   (optional, used on the front page)
+       ---
 
-- *Security policy (24 pages, footnotes)*: Google's BoringCrypto Android
-  FIPS 140-2 security policy, "Public Material – May be reproduced only in
-  its original entirety (without revision)".
-- *FIPS 140-3 security policy template* and *CMVP revalidation change
-  document*: NIST, Cryptographic Module Validation Program, Module
-  Processes (csrc.nist.gov). Works of the United States Government, not
-  subject to copyright.
+2. Put its pictures and diagrams in `posts/<slug>/`.
+3. Run `python3 build.py`, then commit the post and `www/`.
+
+Markdown extras:
+
+- `![alt](<slug>/picture.webp "Caption")` on its own line: a numbered figure.
+- ```` ```figure <slug>/diagram.html ```` : a diagram made of HTML boxes.
+- ```` ```chart ```` : bar chart (title, max, series, caption, then
+  `label | value | value` rows).
+
+## Layout
+
+- `build.py` the generator (Python 3; `vendor/mistune` is the only library)
+- `site.json` the blog's name, address and tagline
+- `static/` the style sheet, fonts (Libre Franklin, OFL) and favicon
+- `posts/` the sources
+- `www/` the built site, which is what gets served
+- `tests/` and `tools/`
+
+## Check
+
+    python3 -m unittest discover -s tests
+    python3 tools/serve.py 8000      # http://127.0.0.1:8000/blog/
+
+Screenshots and timing on a throttled phone (Node 22 and Chromium; set
+`CHROME`, and `TMPDIR` to a folder Chromium may write):
+
+    node tools/browse.mjs shots <folder> http://127.0.0.1:8000/blog/
+    node tools/browse.mjs time http://127.0.0.1:8000/blog/
+
+## Publishing
+
+GitHub Pages' "deploy from a branch" serves only the repository root or
+`/docs`, so serving `www/` needs a GitHub Actions workflow (upload `www/` as
+the Pages artifact). There is none yet.

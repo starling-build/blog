@@ -1,0 +1,18 @@
+<div class="flow">
+<div class="stack-app">
+<div class="box solid"><p><b>apps/OfficeApp</b> (one executable, three editors, 423k lines of Swift)</p></div>
+<div class="box soft"><p>Shared chrome: Ribbon, RibbonFit, Backstage, Dialogs/, status bar, find, fonts, recovery, Site/ (Publish site), Wiki/</p></div>
+<div class="editors">
+<div class="box"><b>Writer</b><small>target OfficeText</small><ul><li>RichEditable</li><li>RichLayout (pages)</li><li>RichDocumentController</li><li>RichDocument</li><li>Docx*.swift, DocRead</li></ul></div>
+<div class="box"><b>Slides</b><small class="gap">&nbsp;</small><ul><li>SlideCanvas</li><li>SlidePainter</li><li>DeckController</li><li>Deck</li><li>PptxReader/Writer</li></ul></div>
+<div class="box"><b>Sheets</b><small class="gap">&nbsp;</small><ul><li>SheetGrid</li><li>SheetPrint</li><li>WorkbookController</li><li>Workbook, Calc</li><li>Xlsx, Xls, Csv</li></ul></div>
+</div>
+<div class="box soft"><p>Package layer: Zip (zlib), MiniXML, CompoundFile, OfficeCrypto, OfficeFonts + metric tables, PdfExport, Metafile</p></div>
+</div>
+<span class="down" aria-hidden="true"></span>
+<div class="box soft"><p><b>sdk/ "FlutterSwift"</b>: the Flutter framework ported to Swift (widgets, rendering, painting, gestures; no Dart VM)</p><p>FlutterSwiftBridge = the dart:ui layer, C++ interop to the engine natively, skwasm exports on the web</p></div>
+<span class="down" aria-hidden="true"></span>
+<div class="box soft"><p><b>Hosts:</b> FlutterCocoa · FlutterWin32 · FlutterGTK · FlutterUIKit · FlutterWeb</p></div>
+<span class="down" aria-hidden="true"></span>
+<div class="box solid"><p><b>starling-engine:</b> the Flutter engine's C/C++ core (fork of flutter/flutter, branch <code>starling</code>): rasterizer, skparagraph text shaping, ICU, SkPDF. On the web: skwasm.</p></div>
+</div>
