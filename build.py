@@ -257,9 +257,8 @@ def document(site, title, description, path, body, css, kind="website", image=No
 <link rel="canonical" href="{canonical}">
 <link rel="icon" href="{base}logo.svg" type="image/svg+xml">
 <link rel="alternate" type="application/atom+xml" title="{esc(site['title'])}" href="{base}feed.xml">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#f7f8fa" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#14151b" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f7f8fa">
 {tags}{extra_head}<style>
 {css}</style>
 </head>

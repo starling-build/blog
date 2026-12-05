@@ -196,6 +196,15 @@ class Published(unittest.TestCase):
     def tearDownClass(cls):
         cls.tmp.cleanup()
 
+    def test_light_only(self):
+        """No dark theme: a phone in dark mode gets the same page, form controls included."""
+        for name in ("index.html", "404.html", os.path.join("starling-office", "index.html")):
+            with open(os.path.join(self.out, name), encoding="utf-8") as f:
+                page = f.read()
+            self.assertIn('<meta name="color-scheme" content="light">', page)
+            self.assertIn(":root{color-scheme:light;", page)
+            self.assertNotIn("prefers-color-scheme", page)
+
     def test_nothing_of_the_markdown_is_lost(self):
         for post in self.posts:
             with open(os.path.join(ROOT, "posts", post["slug"] + ".md"), encoding="utf-8") as f:

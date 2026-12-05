@@ -1,9 +1,7 @@
 /* The look of office.starling.build (starling ui/office/site.css). */
-:root{--bg:#f7f8fa;--surface:#fff;--side:#fbfbfd;--ink:#262a36;--text:#363b49;--nav:#575e6d;--muted:#697080;--line:#e3e5eb;--hair:#eff0f4;--dash:#b9bccb;
+:root{color-scheme:light;--bg:#f7f8fa;--surface:#fff;--side:#fbfbfd;--ink:#262a36;--text:#363b49;--nav:#575e6d;--muted:#697080;--line:#e3e5eb;--hair:#eff0f4;--dash:#b9bccb;
 --accent:#5146a1;--accent-hover:#43388d;--accent-ink:#fff;--soft:#eeebfa;--soft-ink:#493c93;--soft-line:#aca2d4;--faint:#fdfcff;--over:#f0f0f5;--row:#f7f6fc;--focus:#8c7de0;--shade:rgba(38,42,54,.2);--s1:#5146a1;--s2:#d97a2b;
 --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono","Liberation Mono",monospace}
-@media (prefers-color-scheme:dark){:root{--bg:#14151b;--surface:#1b1d25;--side:#181a21;--ink:#eceef4;--text:#cfd3de;--nav:#b4bac8;--muted:#969dad;--line:#2c2f3b;--hair:#262935;--dash:#4a4e61;
---accent:#a99cf0;--accent-hover:#bdb2f6;--accent-ink:#17142e;--soft:#2a2547;--soft-ink:#d0c8fb;--soft-line:#6a5fa8;--faint:#201e2d;--over:#232530;--row:#22212f;--focus:#a99cf0;--shade:rgba(0,0,0,.7);--s1:#8b7cf0;--s2:#c9731f}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-synthesis:style;overflow-wrap:break-word}
