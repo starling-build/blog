@@ -27,7 +27,7 @@ sys.path.insert(0, os.path.join(ROOT, "vendor"))
 import mistune  # noqa: E402
 
 WORDS_PER_MINUTE = 230
-FONTS = [("Regular", "normal", 400), ("Italic", "italic", 400), ("Medium", "normal", 500), ("Bold", "normal", 700)]
+OFFICE = "https://office.starling.build/"
 esc = html.escape
 
 
@@ -255,22 +255,24 @@ def document(site, title, description, path, body, css, kind="website", image=No
 <title>{esc(page_title)}</title>
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{canonical}">
-<link rel="icon" href="{base}favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{base}logo.svg" type="image/svg+xml">
 <link rel="alternate" type="application/atom+xml" title="{esc(site['title'])}" href="{base}feed.xml">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f7f8fa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14151b" media="(prefers-color-scheme: dark)">
 {tags}{extra_head}<style>
 {css}</style>
 </head>
 <body class="{klass}">
-<header class="masthead" id="top"><div class="wrap">
-<div class="brand"><p class="name"><a href="{base}">{esc(site['title'])}</a></p><p class="tagline">{esc(site['tagline'])}</p></div>
-<nav aria-label="Site"><a href="{base}"{home}>Home</a><a href="{base}feed.xml">Feed</a></nav>
-</div></header>
+<header class="topbar" id="top">
+<a class="brand" href="{base}"><img src="{base}logo.svg" width="30" height="30" alt="">Starling <span>Blog</span></a>
+<nav aria-label="Site"><a href="{OFFICE}">Starling Office</a><a href="{base}"{home}>Home</a><a href="{base}feed.xml">Feed</a></nav>
+</header>
 {body}
-<footer class="colophon"><div class="wrap">
-<p><strong>{esc(site['title'])}</strong> © {datetime.date.fromisoformat(site['latest']).year}</p>
-<p class="links"><a href="#top">Back to top</a><a href="{base}feed.xml">Feed</a></p>
-</div></footer>
+<footer class="colophon">
+<p>{esc(site['title'])} © {datetime.date.fromisoformat(site['latest']).year}</p>
+<p class="links"><a href="{OFFICE}">Starling Office</a><a href="#top">Back to top</a><a href="{base}feed.xml">Feed</a></p>
+</footer>
 </body>
 </html>
 """
@@ -301,21 +303,39 @@ def contents_list(headings):
     return "<ol>" + "".join(items) + ("</ol>" if open_sub else "") + "</li></ol>"
 
 
+# Marks the sidebar's entry for the section being read.  Idle until the sidebar is on screen and the page moves.
+CURRENT_SECTION = (
+    "(function(){var s=document.querySelector('.side-scroll'),wide=matchMedia('(min-width:1060px)'),"
+    "links=[].slice.call(s.querySelectorAll('a')),now,queued;"
+    "var heads=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1))});"
+    "function mark(){queued=0;if(!wide.matches)return;var lo=0,hi=heads.length;"
+    "while(lo<hi){var m=(lo+hi)>>1;if(heads[m].getBoundingClientRect().top<=96)lo=m+1;else hi=m}"
+    "if(scrollY>0&&innerHeight+scrollY>=document.documentElement.scrollHeight-2)lo=heads.length;"
+    "var a=links[lo-1];if(a===now)return;if(now)now.removeAttribute('aria-current');now=a;if(!a)return;"
+    "a.setAttribute('aria-current','location');var r=a.getBoundingClientRect(),b=s.getBoundingClientRect();"
+    "if(r.top<b.top+40||r.bottom>b.bottom-40)s.scrollTop+=r.top-b.top-b.height/3}"
+    "function ask(){if(!queued)queued=requestAnimationFrame(mark)}"
+    "addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);"
+    "if(location.hash)addEventListener('load',ask)})();")
+
+
 def post_page(site, post, css):
     base = site["base"]
     toc = contents_list(post["headings"])
     side = phone = script = ""
     if toc:
-        side = f'<aside class="side"><nav aria-label="Contents"><p class="label">Contents</p>{toc}</nav></aside>'
+        side = (f'<aside class="side"><div class="side-scroll"><p class="label">Contents</p>'
+                f'<nav aria-label="Contents">{toc}</nav></div></aside>')
         phone = f'<details class="toc" id="contents"><summary>Contents</summary><nav aria-label="Contents">{toc}</nav></details>'
         # Without this the list stays open after a tap and the reader lands below it.  Reading needs no script.
         script = ("<script>var t=document.getElementById('contents');t.addEventListener('click',function(e){"
                   "var a=e.target.closest('a');if(!a)return;e.preventDefault();t.open=false;"
                   "var h=a.getAttribute('href');history.pushState(null,'',h);"
-                  "document.getElementById(h.slice(1)).scrollIntoView()});</script>")
+                  "document.getElementById(h.slice(1)).scrollIntoView()});" + CURRENT_SECTION + "</script>")
     back = f'<a href="{base}">{esc(site["title"])}</a><span class="dot" aria-hidden="true">·</span>'
-    body = f"""<main class="wrap post">
+    body = f"""<div class="workspace">
 {side}
+<main class="post">
 <article>
 <header class="post-head">
 {meta_line(post, back)}
@@ -328,6 +348,7 @@ def post_page(site, post, css):
 {post['content']}</div>
 </article>
 </main>
+</div>
 {script}"""
     extra = (f'<meta property="article:published_time" content="{post["date"]}">\n'
              f'<meta property="article:author" content="{esc(post["author"])}">\n'
@@ -338,7 +359,8 @@ def post_page(site, post, css):
 
 def index_page(site, posts, css):
     base = site["base"]
-    parts = ['<main class="wrap front">', f'<h1 class="sr">{esc(site["title"])}</h1>']
+    parts = ['<main class="front">', f'<header class="page-heading"><h1>{esc(site["title"])}</h1>'
+             f'<p>{esc(site["tagline"])}</p></header>']
     first, rest = posts[0], posts[1:]
     cover = ""
     if first.get("cover"):
@@ -380,14 +402,11 @@ def feed(site, posts):
     return "\n".join(out) + "\n"
 
 
-def stylesheet(site):
-    faces = "".join(f'@font-face{{font-family:"Libre Franklin";font-style:{style};font-weight:{weight};'
-                    f'font-display:swap;src:url("{site["base"]}static/fonts/LibreFranklin-{name}.woff2") '
-                    f'format("woff2")}}\n' for name, style, weight in FONTS)
+def stylesheet():
     with open(os.path.join(ROOT, "static", "style.css"), encoding="utf-8") as f:
         css = f.read()
     css = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
-    return faces + "\n".join(l.strip() for l in css.split("\n") if l.strip()) + "\n"
+    return "\n".join(l.strip() for l in css.split("\n") if l.strip()) + "\n"
 
 
 def write(path, text):
@@ -405,7 +424,7 @@ def build(out, root=ROOT):
         raise ValueError("no posts")
     posts.sort(key=lambda p: (p["date"], p["slug"]), reverse=True)
     site.update(posts_dir=posts_dir, latest=posts[0]["date"])
-    css = stylesheet(site)
+    css = stylesheet()
     shutil.rmtree(out, ignore_errors=True)
     os.makedirs(out)
     for p in posts:
@@ -416,11 +435,10 @@ def build(out, root=ROOT):
         write(os.path.join(out, p["slug"], "index.html"), post_page(site, p, css))
     write(os.path.join(out, "index.html"), index_page(site, posts, css))
     write(os.path.join(out, "feed.xml"), feed(site, posts))
-    missing = (f'<main class="wrap front"><h1>Page not found</h1><p><a href="{site["base"]}">'
+    missing = (f'<main class="front"><h1>Page not found</h1><p><a href="{site["base"]}">'
                f'Go to the front page</a></p></main>')
     write(os.path.join(out, "404.html"), document(site, "Page not found", site["tagline"], "404.html", missing, css))
-    shutil.copytree(os.path.join(root, "static", "fonts"), os.path.join(out, "static", "fonts"))
-    shutil.copy(os.path.join(root, "static", "favicon.svg"), os.path.join(out, "favicon.svg"))
+    shutil.copy(os.path.join(root, "static", "logo.svg"), os.path.join(out, "logo.svg"))
     write(os.path.join(out, ".nojekyll"), "")
     return posts
 

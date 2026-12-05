@@ -126,10 +126,10 @@ class Site(unittest.TestCase):
         cls.tmp = tempfile.TemporaryDirectory()
         root = cls.tmp.name
         os.makedirs(os.path.join(root, "posts"))
-        os.makedirs(os.path.join(root, "static", "fonts"))
+        os.makedirs(os.path.join(root, "static"))
         files = {
             "site.json": '{"title":"B","tagline":"t","url":"https://e.test/b","base":"/b/","author":"Us","language":"en"}',
-            "static/style.css": "body{}", "static/favicon.svg": "<svg/>",
+            "static/style.css": "body{}", "static/logo.svg": "<svg/>",
             "posts/old.md": "---\ntitle: Old <one>\ndate: 2025-01-01\nsummary: s & s\n---\n## A\n\ntext\n",
             "posts/new.md": "---\ntitle: New\ndate: 2026-03-04\nsummary: n\nauthor: Me\n---\n## A\n\n### B\n\n## A\n",
         }
@@ -174,6 +174,13 @@ class Site(unittest.TestCase):
         self.assertIn('<h2 id="a">', post)
         self.assertIn('<h2 id="a-2">', post)
         self.assertIn('<a href="#b">B</a>', post)
+
+
+    def test_no_web_font_is_asked_for(self):
+        for name in ("index.html", "new/index.html", "404.html"):
+            page = self.read(name)
+            self.assertNotRegex(page, r"@font-face|\.woff|fonts\.googleapis")
+        self.assertFalse(os.path.exists(os.path.join(self.out, "static")))
 
 
 class Published(unittest.TestCase):

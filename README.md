@@ -30,7 +30,7 @@ Markdown extras:
 
 - `build.py` the generator (Python 3; `vendor/mistune` is the only library)
 - `site.json` the blog's name, address and tagline
-- `static/` the style sheet, fonts (Libre Franklin, OFL) and favicon
+- `static/` the style sheet (the look of office.starling.build; system fonts, no web fonts) and the Starling logo
 - `posts/` the sources
 - `docs/` the built site, which is what gets served
 - `tests/` and `tools/`
